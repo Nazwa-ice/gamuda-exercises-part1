@@ -1,0 +1,15 @@
+/* Container lays out items horizontally */
+.step-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* Spreads items evenly across the width */
+  align-items: center;
+  gap: 1rem; /* Sets equal space between items */
+}
+
+/* Individual step stacks icon above text */
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
